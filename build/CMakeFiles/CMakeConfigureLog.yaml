@@ -1,0 +1,2939 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/home/kali/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/local/games/"
+      - "/usr/games/"
+      - "/home/kali/.dotnet/tools/"
+    searched_directories:
+      - "/home/kali/.local/bin/uname"
+      - "/usr/local/sbin/uname"
+      - "/usr/sbin/uname"
+      - "/sbin/uname"
+      - "/usr/local/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Linux - 6.19.14+kali-amd64 - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "LAST"
+      SearchAppBundle: "LAST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gmake"
+      - "make"
+      - "smake"
+    candidate_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools/"
+      - "/home/kali/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/local/games/"
+      - "/usr/games/"
+      - "/home/kali/.dotnet/tools/"
+    searched_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/gmake"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools/gmake"
+      - "/home/kali/.local/bin/gmake"
+      - "/usr/local/sbin/gmake"
+      - "/usr/sbin/gmake"
+      - "/sbin/gmake"
+      - "/usr/local/bin/gmake"
+    found: "/usr/bin/gmake"
+    search_context:
+      CMAKE_PROGRAM_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools"
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCompiler.cmake:73 (find_program)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER"
+    description: "CXX compiler"
+    settings:
+      SearchFramework: "LAST"
+      SearchAppBundle: "LAST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "c++"
+      - "CC"
+      - "g++"
+      - "aCC"
+      - "cl"
+      - "bcc"
+      - "xlC"
+      - "icpx"
+      - "icx"
+      - "clang++"
+    candidate_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools/"
+      - "/home/kali/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/local/games/"
+      - "/usr/games/"
+      - "/home/kali/.dotnet/tools/"
+    searched_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/c++"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools/c++"
+      - "/home/kali/.local/bin/c++"
+      - "/usr/local/sbin/c++"
+      - "/usr/sbin/c++"
+      - "/sbin/c++"
+      - "/usr/local/bin/c++"
+    found: "/usr/bin/c++"
+    search_context:
+      CMAKE_PROGRAM_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools"
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "LAST"
+      SearchAppBundle: "LAST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/usr/share/cmake-4.3/Modules/"
+    found: "/usr/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/kali/Desktop/seraph/build/CMakeFiles/4.3.4/CompilerIdCXX/a.out
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "LAST"
+      SearchAppBundle: "LAST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/"
+      - "/usr/bin/"
+      - "/home/kali/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/usr/local/games/"
+      - "/usr/games/"
+      - "/home/kali/.dotnet/tools/"
+    searched_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/ar"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/ar"
+    found: "/usr/bin/ar"
+    search_context:
+      CMAKE_PROGRAM_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools"
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "LAST"
+      SearchAppBundle: "LAST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/"
+      - "/usr/bin/"
+      - "/home/kali/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/usr/local/games/"
+      - "/usr/games/"
+      - "/home/kali/.dotnet/tools/"
+    searched_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/ranlib"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/ranlib"
+    found: "/usr/bin/ranlib"
+    search_context:
+      CMAKE_PROGRAM_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools"
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "LAST"
+      SearchAppBundle: "LAST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/"
+      - "/usr/bin/"
+      - "/home/kali/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/usr/local/games/"
+      - "/usr/games/"
+      - "/home/kali/.dotnet/tools/"
+    searched_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/strip"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/strip"
+    found: "/usr/bin/strip"
+    search_context:
+      CMAKE_PROGRAM_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools"
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "LAST"
+      SearchAppBundle: "LAST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/"
+      - "/usr/bin/"
+      - "/home/kali/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/usr/local/games/"
+      - "/usr/games/"
+      - "/home/kali/.dotnet/tools/"
+    searched_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/ld"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/ld"
+    found: "/usr/bin/ld"
+    search_context:
+      CMAKE_PROGRAM_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools"
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "LAST"
+      SearchAppBundle: "LAST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/"
+      - "/usr/bin/"
+      - "/home/kali/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/usr/local/games/"
+      - "/usr/games/"
+      - "/home/kali/.dotnet/tools/"
+    searched_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/nm"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/nm"
+    found: "/usr/bin/nm"
+    search_context:
+      CMAKE_PROGRAM_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools"
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "LAST"
+      SearchAppBundle: "LAST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/"
+      - "/usr/bin/"
+      - "/home/kali/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/usr/local/games/"
+      - "/usr/games/"
+      - "/home/kali/.dotnet/tools/"
+    searched_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/objdump"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/objdump"
+    found: "/usr/bin/objdump"
+    search_context:
+      CMAKE_PROGRAM_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools"
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "LAST"
+      SearchAppBundle: "LAST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/"
+      - "/usr/bin/"
+      - "/home/kali/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/usr/local/games/"
+      - "/usr/games/"
+      - "/home/kali/.dotnet/tools/"
+    searched_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/objcopy"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/objcopy"
+    found: "/usr/bin/objcopy"
+    search_context:
+      CMAKE_PROGRAM_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools"
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "LAST"
+      SearchAppBundle: "LAST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/"
+      - "/usr/bin/"
+      - "/home/kali/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/usr/local/games/"
+      - "/usr/games/"
+      - "/home/kali/.dotnet/tools/"
+    searched_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/readelf"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/readelf"
+    found: "/usr/bin/readelf"
+    search_context:
+      CMAKE_PROGRAM_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools"
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "LAST"
+      SearchAppBundle: "LAST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/"
+      - "/usr/bin/"
+      - "/home/kali/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/usr/local/games/"
+      - "/usr/games/"
+      - "/home/kali/.dotnet/tools/"
+    searched_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/dlltool"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/dlltool"
+      - "/usr/bin/dlltool"
+      - "/home/kali/.local/bin/dlltool"
+      - "/usr/local/sbin/dlltool"
+      - "/usr/sbin/dlltool"
+      - "/sbin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/bin/dlltool"
+      - "/usr/local/games/dlltool"
+      - "/usr/games/dlltool"
+      - "/home/kali/.dotnet/tools/dlltool"
+    found: false
+    search_context:
+      CMAKE_PROGRAM_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools"
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "LAST"
+      SearchAppBundle: "LAST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/"
+      - "/usr/bin/"
+      - "/home/kali/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/usr/local/games/"
+      - "/usr/games/"
+      - "/home/kali/.dotnet/tools/"
+    searched_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/addr2line"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/addr2line"
+    found: "/usr/bin/addr2line"
+    search_context:
+      CMAKE_PROGRAM_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools"
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "LAST"
+      SearchAppBundle: "LAST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/"
+      - "/usr/bin/"
+      - "/home/kali/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/usr/local/games/"
+      - "/usr/games/"
+      - "/home/kali/.dotnet/tools/"
+    searched_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/tapi"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/tapi"
+      - "/usr/bin/tapi"
+      - "/home/kali/.local/bin/tapi"
+      - "/usr/local/sbin/tapi"
+      - "/usr/sbin/tapi"
+      - "/sbin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/bin/tapi"
+      - "/usr/local/games/tapi"
+      - "/usr/games/tapi"
+      - "/home/kali/.dotnet/tools/tapi"
+    found: false
+    search_context:
+      CMAKE_PROGRAM_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools"
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "LAST"
+      SearchAppBundle: "LAST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-16.2"
+      - "gcc-ar-16"
+      - "gcc-ar16"
+      - "gcc-ar"
+    candidate_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/"
+      - "/usr/bin/"
+      - "/home/kali/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/usr/local/games/"
+      - "/usr/games/"
+      - "/home/kali/.dotnet/tools/"
+    searched_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/gcc-ar-16.2"
+      - "/usr/bin/gcc-ar-16.2"
+      - "/home/kali/.local/bin/gcc-ar-16.2"
+      - "/usr/local/sbin/gcc-ar-16.2"
+      - "/usr/sbin/gcc-ar-16.2"
+      - "/sbin/gcc-ar-16.2"
+      - "/usr/local/bin/gcc-ar-16.2"
+      - "/bin/gcc-ar-16.2"
+      - "/usr/local/games/gcc-ar-16.2"
+      - "/usr/games/gcc-ar-16.2"
+      - "/home/kali/.dotnet/tools/gcc-ar-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/gcc-ar-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/gcc-ar-16"
+    found: "/usr/bin/gcc-ar-16"
+    search_context:
+      CMAKE_PROGRAM_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools"
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "LAST"
+      SearchAppBundle: "LAST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-16.2"
+      - "gcc-ranlib-16"
+      - "gcc-ranlib16"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/"
+      - "/usr/bin/"
+      - "/home/kali/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/usr/local/games/"
+      - "/usr/games/"
+      - "/home/kali/.dotnet/tools/"
+    searched_directories:
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/gcc-ranlib-16.2"
+      - "/usr/bin/gcc-ranlib-16.2"
+      - "/home/kali/.local/bin/gcc-ranlib-16.2"
+      - "/usr/local/sbin/gcc-ranlib-16.2"
+      - "/usr/sbin/gcc-ranlib-16.2"
+      - "/sbin/gcc-ranlib-16.2"
+      - "/usr/local/bin/gcc-ranlib-16.2"
+      - "/bin/gcc-ranlib-16.2"
+      - "/usr/local/games/gcc-ranlib-16.2"
+      - "/usr/games/gcc-ranlib-16.2"
+      - "/home/kali/.dotnet/tools/gcc-ranlib-16.2"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/bin/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.local/bin/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/sbin/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/sbin/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/sbin/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/bin/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/bin/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/local/games/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/usr/games/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/home/kali/.dotnet/tools/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/bin/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.local/bin/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/sbin/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/sbin/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/sbin/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/bin/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/bin/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/local/games/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/usr/games/gcc-ranlib-16"
+      - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/home/kali/.dotnet/tools/gcc-ranlib-16"
+    found: "/usr/bin/gcc-ranlib-16"
+    search_context:
+      CMAKE_PROGRAM_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/tools"
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/usr/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/kali/Desktop/seraph/build/CMakeFiles/CMakeScratch/TryCompile-2v1W0n"
+      binary: "/home/kali/Desktop/seraph/build/CMakeFiles/CMakeScratch/TryCompile-2v1W0n"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      VCPKG_INSTALLED_DIR: "/home/kali/Desktop/seraph/vcpkg_installed"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_TARGET_TRIPLET: "x64-linux-compat"
+      Z_VCPKG_ROOT_DIR: "/home/kali/vcpkg"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/kali/Desktop/seraph/build/CMakeFiles/CMakeScratch/TryCompile-2v1W0n'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_bd196/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_bd196.dir/build.make CMakeFiles/cmTC_bd196.dir/build
+        gmake[1]: Entering directory '/home/kali/Desktop/seraph/build/CMakeFiles/CMakeScratch/TryCompile-2v1W0n'
+        Building CXX object CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Debian 16.2.0-5' --with-bugurl=file:///usr/share/doc/gcc-16/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2,rust,cobol,algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-16 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-16-16.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/reproducible-path/gcc-16-16.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.2.0 (Debian 16.2.0-5) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_bd196.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/16/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_bd196.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -o /tmp/ccnsUp6b.s
+        GNU C++20 (Debian 16.2.0-5) version 16.2.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 16.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/16"
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/16/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/16/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/16/../../../../x86_64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/include/c++/16
+         /usr/include/x86_64-linux-gnu/c++/16
+         /usr/include/c++/16/backward
+         /usr/lib/gcc/x86_64-linux-gnu/16/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        Compiler executable checksum: 1e155e09fc94564bd0e0d13d77c03315
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_bd196.dir/'
+         /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccnsUp6b.s
+        GNU assembler version 2.46 (x86_64-linux-gnu) using BFD version (GNU Binutils for Debian) 2.46
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/16/:/usr/libexec/gcc/x86_64-linux-gnu/16/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/16/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/16/:/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/16/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/16/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_bd196
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_bd196.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/16/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Debian 16.2.0-5' --with-bugurl=file:///usr/share/doc/gcc-16/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2,rust,cobol,algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-16 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-16-16.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/reproducible-path/gcc-16-16.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.2.0 (Debian 16.2.0-5) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/16/:/usr/libexec/gcc/x86_64-linux-gnu/16/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/16/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/16/:/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/16/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/16/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_bd196' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_bd196.'
+         /usr/libexec/gcc/x86_64-linux-gnu/16/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccu22eo5.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_bd196 /usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/16 -L/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/16/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/crtn.o
+        collect2 version 16.2.0
+        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccu22eo5.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_bd196 /usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/16 -L/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/16/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/crtn.o
+        GNU ld (GNU Binutils for Debian) 2.46
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_bd196' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_bd196.'
+        /usr/bin/c++ -v -Wl,-v CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_bd196
+        gmake[1]: Leaving directory '/home/kali/Desktop/seraph/build/CMakeFiles/CMakeScratch/TryCompile-2v1W0n'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "/usr/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/include/c++/16]
+          add: [/usr/include/x86_64-linux-gnu/c++/16]
+          add: [/usr/include/c++/16/backward]
+          add: [/usr/lib/gcc/x86_64-linux-gnu/16/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/include/c++/16] ==> [/usr/include/c++/16]
+        collapse include dir [/usr/include/x86_64-linux-gnu/c++/16] ==> [/usr/include/x86_64-linux-gnu/c++/16]
+        collapse include dir [/usr/include/c++/16/backward] ==> [/usr/include/c++/16/backward]
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/16/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/16/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/include/c++/16;/usr/include/x86_64-linux-gnu/c++/16;/usr/include/c++/16/backward;/usr/lib/gcc/x86_64-linux-gnu/16/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "/usr/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/home/kali/Desktop/seraph/build/CMakeFiles/CMakeScratch/TryCompile-2v1W0n']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_bd196/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_bd196.dir/build.make CMakeFiles/cmTC_bd196.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/kali/Desktop/seraph/build/CMakeFiles/CMakeScratch/TryCompile-2v1W0n']
+        ignore line: [Building CXX object CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Debian 16.2.0-5' --with-bugurl=file:///usr/share/doc/gcc-16/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 rust cobol algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-16 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-16-16.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/reproducible-path/gcc-16-16.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.2.0 (Debian 16.2.0-5) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_bd196.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/16/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_bd196.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -o /tmp/ccnsUp6b.s]
+        ignore line: [GNU C++20 (Debian 16.2.0-5) version 16.2.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 16.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/16"]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/16/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/16/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/16/../../../../x86_64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/include/c++/16]
+        ignore line: [ /usr/include/x86_64-linux-gnu/c++/16]
+        ignore line: [ /usr/include/c++/16/backward]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/16/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 1e155e09fc94564bd0e0d13d77c03315]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_bd196.dir/']
+        ignore line: [ /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccnsUp6b.s]
+        ignore line: [GNU assembler version 2.46 (x86_64-linux-gnu) using BFD version (GNU Binutils for Debian) 2.46]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/16/:/usr/libexec/gcc/x86_64-linux-gnu/16/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/16/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/16/:/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/16/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/16/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_bd196]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_bd196.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/16/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Debian 16.2.0-5' --with-bugurl=file:///usr/share/doc/gcc-16/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 rust cobol algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-16 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-16-16.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/reproducible-path/gcc-16-16.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.2.0 (Debian 16.2.0-5) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/16/:/usr/libexec/gcc/x86_64-linux-gnu/16/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/16/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/16/:/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/16/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/16/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_bd196' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_bd196.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/16/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccu22eo5.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_bd196 /usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/16 -L/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/16/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/16/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/16/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/16/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccu22eo5.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-latomic_asneeded] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_bd196] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/16/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/16/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/16] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/16]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/16/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/16/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/16/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/16/../../..]
+          arg [-L/lib] ==> dir [/lib]
+          arg [-L/usr/lib] ==> dir [/usr/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-latomic_asneeded] ==> lib [atomic_asneeded]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/16/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/16/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [collect2 version 16.2.0]
+        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccu22eo5.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_bd196 /usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/16 -L/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/16/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_bd196.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/crtn.o]
+        linker tool for 'CXX': /usr/bin/ld
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/16] ==> [/usr/lib/gcc/x86_64-linux-gnu/16]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/16/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/16/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/16/../../..] ==> [/usr/lib]
+        collapse library dir [/lib] ==> [/lib]
+        collapse library dir [/usr/lib] ==> [/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;atomic_asneeded;c;gcc_s;gcc]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/16/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/16/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/16;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "/usr/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld (GNU Binutils for Debian) 2.46
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/kali/vcpkg/scripts/buildsystems/vcpkg.cmake:957 (_find_package)"
+      - "CMakeLists.txt:4 (find_package)"
+    name: "nlohmann_json"
+    configs:
+      -
+        filename: "nlohmann_json.cps"
+        kind: "cps"
+      -
+        filename: "nlohmann_jsonConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "nlohmann_json-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "nlohmann_json"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/nlohmann_jsonConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/nlohmann_json-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/nlohmann_json.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/nlohmann_json.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/nlohmann_json.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/nlohmann_jsonConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/nlohmann_json-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/nlohmann_json.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/nlohmann_json.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/nlohmann_json.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/nlohmann_jsonConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/nlohmann_json-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/nlohmann_json.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/nlohmann_json.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/nlohmann_json.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/nlohmann_jsonConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/nlohmann_json-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/lib/x86_64-linux-gnu/cps/nlohmann_json.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/lib/cps/nlohmann_json.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/share/cps/nlohmann_json.cps"
+        mode: "cps"
+        reason: "no_exist"
+    found:
+      path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/share/nlohmann_json/nlohmann_jsonConfig.cmake"
+      mode: "config"
+      version: "3.12.0"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/kali/vcpkg/scripts/buildsystems/vcpkg.cmake:957 (_find_package)"
+      - "CMakeLists.txt:5 (find_package)"
+    name: "Jolt"
+    configs:
+      -
+        filename: "Jolt.cps"
+        kind: "cps"
+      -
+        filename: "jolt.cps"
+        kind: "cps"
+      -
+        filename: "JoltConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "jolt-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Jolt"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/JoltConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/jolt-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/Jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/Jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/Jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/JoltConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/jolt-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/Jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/Jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/Jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/JoltConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/jolt-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/Jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/Jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/Jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/JoltConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/jolt-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/lib/x86_64-linux-gnu/cps/Jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/lib/x86_64-linux-gnu/cps/jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/lib/cps/Jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/lib/cps/jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/share/cps/Jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/share/cps/jolt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/share/joltphysics/JoltConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/share/joltphysics/jolt-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/share/Jolt/JoltConfig.cmake"
+      mode: "config"
+      version: ""
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/usr/share/cmake-4.3/Modules/CheckCXXSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-4.3/Modules/FindThreads.cmake:162 (check_cxx_source_compiles)"
+      - "/usr/share/cmake-4.3/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "/home/kali/vcpkg/scripts/buildsystems/vcpkg.cmake:957 (_find_package)"
+      - "/usr/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/usr/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "vcpkg_installed/x64-linux-compat/share/glfw3/glfw3Config.cmake:2 (find_dependency)"
+      - "/home/kali/vcpkg/scripts/buildsystems/vcpkg.cmake:957 (_find_package)"
+      - "CMakeLists.txt:7 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/home/kali/Desktop/seraph/build/CMakeFiles/CMakeScratch/TryCompile-bX58NW"
+      binary: "/home/kali/Desktop/seraph/build/CMakeFiles/CMakeScratch/TryCompile-bX58NW"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      VCPKG_INSTALLED_DIR: "/home/kali/Desktop/seraph/vcpkg_installed"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_TARGET_TRIPLET: "x64-linux-compat"
+      Z_VCPKG_ROOT_DIR: "/home/kali/vcpkg"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/kali/Desktop/seraph/build/CMakeFiles/CMakeScratch/TryCompile-bX58NW'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4e88e/fast
+        gmake[1]: Entering directory '/home/kali/Desktop/seraph/build/CMakeFiles/CMakeScratch/TryCompile-bX58NW'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_4e88e.dir/build.make CMakeFiles/cmTC_4e88e.dir/build
+        gmake[2]: Entering directory '/home/kali/Desktop/seraph/build/CMakeFiles/CMakeScratch/TryCompile-bX58NW'
+        Building CXX object CMakeFiles/cmTC_4e88e.dir/src.cxx.o
+        /usr/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu++20 -o CMakeFiles/cmTC_4e88e.dir/src.cxx.o -c /home/kali/Desktop/seraph/build/CMakeFiles/CMakeScratch/TryCompile-bX58NW/src.cxx
+        Linking CXX executable cmTC_4e88e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4e88e.dir/link.txt --verbose=1
+        /usr/bin/c++ CMakeFiles/cmTC_4e88e.dir/src.cxx.o -o cmTC_4e88e
+        gmake[2]: Leaving directory '/home/kali/Desktop/seraph/build/CMakeFiles/CMakeScratch/TryCompile-bX58NW'
+        gmake[1]: Leaving directory '/home/kali/Desktop/seraph/build/CMakeFiles/CMakeScratch/TryCompile-bX58NW'
+        
+      exitCode: 0
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/kali/vcpkg/scripts/buildsystems/vcpkg.cmake:957 (_find_package)"
+      - "CMakeLists.txt:7 (find_package)"
+    name: "glfw3"
+    configs:
+      -
+        filename: "glfw3.cps"
+        kind: "cps"
+      -
+        filename: "glfw3Config.cmake"
+        kind: "cmake"
+      -
+        filename: "glfw3-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "glfw3"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/glfw3Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/glfw3-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/glfw3.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/glfw3.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/glfw3.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/glfw3Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/glfw3-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/glfw3.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/glfw3.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/glfw3.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/glfw3Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/glfw3-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/glfw3.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/glfw3.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/glfw3.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/glfw3Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/glfw3-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/lib/x86_64-linux-gnu/cps/glfw3.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/lib/cps/glfw3.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/share/cps/glfw3.cps"
+        mode: "cps"
+        reason: "no_exist"
+    found:
+      path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/share/glfw3/glfw3Config.cmake"
+      mode: "config"
+      version: "3.5.1"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/kali/vcpkg/scripts/buildsystems/vcpkg.cmake:957 (_find_package)"
+      - "CMakeLists.txt:8 (find_package)"
+    name: "glad"
+    configs:
+      -
+        filename: "glad.cps"
+        kind: "cps"
+      -
+        filename: "gladConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "glad-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "glad"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/gladConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/glad-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/glad.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/glad.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/glad.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/gladConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/glad-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/glad.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/glad.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/glad.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/gladConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/glad-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/glad.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/glad.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/glad.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/gladConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/glad-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/lib/x86_64-linux-gnu/cps/glad.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/lib/cps/glad.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/share/cps/glad.cps"
+        mode: "cps"
+        reason: "no_exist"
+    found:
+      path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/share/glad/gladConfig.cmake"
+      mode: "config"
+      version: "0.1.36"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/kali/vcpkg/scripts/buildsystems/vcpkg.cmake:957 (_find_package)"
+      - "CMakeLists.txt:9 (find_package)"
+    name: "glm"
+    configs:
+      -
+        filename: "glm.cps"
+        kind: "cps"
+      -
+        filename: "glmConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "glm-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "glm"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/glmConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/glm-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/glmConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/glm-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/glmConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/glm-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/glmConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/glm-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/lib/x86_64-linux-gnu/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/lib/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/share/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+    found:
+      path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/share/glm/glmConfig.cmake"
+      mode: "config"
+      version: "1.0.3"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/kali/vcpkg/scripts/buildsystems/vcpkg.cmake:957 (_find_package)"
+      - "CMakeLists.txt:10 (find_package)"
+    name: "imgui"
+    configs:
+      -
+        filename: "imgui.cps"
+        kind: "cps"
+      -
+        filename: "imguiConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "imgui-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "imgui"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/imguiConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/imgui-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/imgui.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/imgui.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/imgui.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/imguiConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/imgui-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/imgui.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/imgui.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/imgui.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/imguiConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/imgui-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/x86_64-linux-gnu/cps/imgui.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/lib/cps/imgui.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug/share/cps/imgui.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/imguiConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/imgui-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/lib/x86_64-linux-gnu/cps/imgui.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/lib/cps/imgui.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/share/cps/imgui.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/share/imgui/imguiConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/share/imgui/imgui-config.cmake"
+      mode: "config"
+      version: ""
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug"
+        - "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+      ENV{PATH}:
+        - "/home/kali/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/kali/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_FIND_ROOT_PATH: "/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat/debug;/home/kali/Desktop/seraph/vcpkg_installed/x64-linux-compat"
+...

@@ -1,0 +1,15 @@
+{
+  "name": "seraph",
+  "version": "0.1.0",
+  "dependencies": [
+    "nlohmann-json",
+    "joltphysics",
+    "glfw3",
+    "glad",
+    "glm",
+    {
+      "name": "imgui",
+      "features": ["glfw-binding", "opengl3-binding"]
+    }
+  ]
+}

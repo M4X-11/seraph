@@ -1,0 +1,449 @@
+Detecting compiler hash for triplet x64-linux...
+Compiler found: /usr/bin/c++
+Detecting compiler hash for triplet x64-linux-compat...
+Compiler found: /usr/bin/c++
+The following packages are already installed:
+  * egl-registry:x64-linux-compat@2026-11-06
+    glad[core,loader]:x64-linux-compat@0.1.36
+    joltphysics:x64-linux-compat@5.7.0
+  * libiconv:x64-linux@1.19.1
+  * libiconv:x64-linux-compat@1.19.1
+  * libxml2[core,zlib,tools,iconv]:x64-linux@2.15.4
+  * libxml2[core,zlib,iconv]:x64-linux-compat@2.15.4
+  * libxslt[core,tools,thread,profiler]:x64-linux@1.1.45
+  * libxslt[core,thread,profiler]:x64-linux-compat@1.1.45
+    nlohmann-json:x64-linux-compat@3.12.0#2
+  * opengl-registry:x64-linux-compat@2026-08-03
+  * pthread:x64-linux-compat@3.0.0#2
+  * pthreads:x64-linux-compat@3.0.0#14
+  * vcpkg-cmake:x64-linux@2026-11-09
+  * vcpkg-cmake-config:x64-linux@2026-07-21
+  * vcpkg-cmake-get-vars:x64-linux@2026-12-07
+  * vcpkg-make:x64-linux@2026-12-07
+  * vcpkg-tool-meson:x64-linux@1.12.1#2
+  * xcb-proto:x64-linux-compat@1.17.0
+  * xcb-util-m4:x64-linux-compat@2022-07-01
+  * xorg-macros:x64-linux-compat@1.20.2#1
+  * xproto:x64-linux-compat@2021.5
+  * xtrans:x64-linux-compat@1.6.0#1
+  * zlib:x64-linux-compat@1.4
+  * zlib:x64-linux@1.4
+The following packages will be built and installed:
+  * bzip2[core,tool]:x64-linux-compat@1.0.8#6
+  * bzip2[core,tool]:x64-linux@1.0.8#6
+    glfw3:x64-linux-compat@3.5.1
+    glm:x64-linux-compat@1.0.3
+    imgui[core,glfw-binding,opengl3-binding]:x64-linux-compat@1.93.1
+  * liblzma:x64-linux-compat@5.8.5
+  * liblzma:x64-linux@5.8.5
+  * libx11:x64-linux-compat@1.8.14
+  * libx11:x64-linux@1.8.14
+  * libxau:x64-linux-compat@1.0.12#2
+  * libxau:x64-linux@1.0.12#2
+  * libxcb:x64-linux@1.17.0
+  * libxcb:x64-linux-compat@1.17.0
+  * libxdmcp:x64-linux-compat@1.1.5#1
+  * libxdmcp:x64-linux@1.1.5#1
+  * pthread:x64-linux@3.0.0#2
+  * pthread-stubs:x64-linux-compat@0.5#1
+  * pthread-stubs:x64-linux@0.5#1
+  * pthreads:x64-linux@3.0.0#14
+  * xcb-proto:x64-linux@1.17.0
+  * xcb-util-m4:x64-linux@2022-07-01
+  * xorg-macros:x64-linux@1.20.2#1
+  * xproto:x64-linux@2021.5
+  * xtrans:x64-linux@1.6.0#1
+Additional packages (*) will be modified to complete this operation.
+Restored 0 package(s) from /home/kali/.cache/vcpkg/archives in 273 us. Use --debug to see more details.
+Installing 1/24 pthread-stubs:x64-linux-compat@0.5#1...
+pthread-stubs:x64-linux-compat@0.5#1 package ABI: e146d77a622d748231af83f4c77c97573243e3dca14bcb87b6eff75ea32afac3
+Building pthread-stubs:x64-linux-compat@0.5#1...
+/home/kali/Desktop/seraph/triplets/x64-linux-compat.cmake: info: loaded overlay triplet from here
+-- Using cached lib-pthread-stubs-libpthread-stubs-0.5.tar.gz
+-- Cleaning sources at /home/kali/vcpkg/buildtrees/pthread-stubs/src/-stubs-0.5-7e5f48aab9.clean. Use --editable to skip cleaning for the packages you specify.
+-- Extracting source /home/kali/vcpkg/downloads/lib-pthread-stubs-libpthread-stubs-0.5.tar.gz
+-- Using source at /home/kali/vcpkg/buildtrees/pthread-stubs/src/-stubs-0.5-7e5f48aab9.clean
+-- Getting CMake variables for x64-linux-compat
+-- Loading CMake variables from /home/kali/vcpkg/buildtrees/pthread-stubs/cmake-get-vars_C_CXX-x64-linux-compat.cmake.log
+-- Generating configure for x64-linux-compat
+-- Finished generating configure for x64-linux-compat
+-- Configuring x64-linux-compat-dbg
+-- Configuring x64-linux-compat-rel
+-- Building/Installing x64-linux-compat-dbg
+-- Making target 'all' for x64-linux-compat-dbg
+-- Making target 'install' for x64-linux-compat-dbg
+-- Building/Installing x64-linux-compat-rel
+-- Making target 'all' for x64-linux-compat-rel
+-- Making target 'install' for x64-linux-compat-rel
+-- Fixing pkgconfig file: /home/kali/vcpkg/packages/pthread-stubs_x64-linux-compat/lib/pkgconfig/pthread-stubs.pc
+-- Fixing pkgconfig file: /home/kali/vcpkg/packages/pthread-stubs_x64-linux-compat/debug/lib/pkgconfig/pthread-stubs.pc
+-- Installing: /home/kali/vcpkg/packages/pthread-stubs_x64-linux-compat/share/pthread-stubs/copyright
+-- Performing post-build validation
+Starting submission of pthread-stubs:x64-linux-compat@0.5#1 to 1 binary cache(s) in the background
+Elapsed time to handle pthread-stubs:x64-linux-compat: 5.3 s
+Installing 2/24 liblzma:x64-linux-compat@5.8.5...
+liblzma:x64-linux-compat@5.8.5 package ABI: 9f41aab390c22959d8b05f7613840a9b967b0c347e893c108879b513f225c3fe
+Building liblzma:x64-linux-compat@5.8.5...
+/home/kali/Desktop/seraph/triplets/x64-linux-compat.cmake: info: loaded overlay triplet from here
+Downloading https://github.com/tukaani-project/xz/archive/v5.8.5.tar.gz -> tukaani-project-xz-v5.8.5.tar.gz
+Successfully downloaded tukaani-project-xz-v5.8.5.tar.gz
+-- Extracting source /home/kali/vcpkg/downloads/tukaani-project-xz-v5.8.5.tar.gz
+-- Applying patch build-tools.patch
+-- Using source at /home/kali/vcpkg/buildtrees/liblzma/src/v5.8.5-ddd35cd76e.clean
+-- Configuring x64-linux-compat
+-- Building x64-linux-compat-dbg
+-- Building x64-linux-compat-rel
+-- Fixing pkgconfig file: /home/kali/vcpkg/packages/liblzma_x64-linux-compat/lib/pkgconfig/liblzma.pc
+-- Fixing pkgconfig file: /home/kali/vcpkg/packages/liblzma_x64-linux-compat/debug/lib/pkgconfig/liblzma.pc
+-- Installing: /home/kali/vcpkg/packages/liblzma_x64-linux-compat/share/liblzma/copyright
+-- Performing post-build validation
+Starting submission of liblzma:x64-linux-compat@5.8.5 to 1 binary cache(s) in the background
+Elapsed time to handle liblzma:x64-linux-compat: 12 s
+Completed submission of pthread-stubs:x64-linux-compat@0.5#1 to 1 binary cache(s) in 3.23 ms
+Installing 3/24 libxdmcp:x64-linux-compat@1.1.5#1...
+libxdmcp:x64-linux-compat@1.1.5#1 package ABI: f2fa83249ede1900907c554b0f6998a0bc17b4d88ea0a0dbf15a16aecd74144c
+Building libxdmcp:x64-linux-compat@1.1.5#1...
+/home/kali/Desktop/seraph/triplets/x64-linux-compat.cmake: info: loaded overlay triplet from here
+-- Utils and libraries provided by 'libxdmcp' should be provided by your system! Install the required packages or force vcpkg libraries by setting X_VCPKG_FORCE_VCPKG_X_LIBRARIES in your triplet
+-- Skipping post-build validation due to VCPKG_POLICY_EMPTY_PACKAGE
+Starting submission of libxdmcp:x64-linux-compat@1.1.5#1 to 1 binary cache(s) in the background
+Elapsed time to handle libxdmcp:x64-linux-compat: 73 ms
+Installing 4/24 bzip2[core,tool]:x64-linux-compat@1.0.8#6...
+bzip2[core,tool]:x64-linux-compat@1.0.8#6 package ABI: e88c390ac41f11f70684072af44d4125a30270f5d870f23dc8375a64b62525c6
+Building bzip2[core,tool]:x64-linux-compat@1.0.8#6...
+/home/kali/Desktop/seraph/triplets/x64-linux-compat.cmake: info: loaded overlay triplet from here
+Downloading bzip2-1.0.8.tar.gz, trying https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz
+Successfully downloaded bzip2-1.0.8.tar.gz
+-- Extracting source /home/kali/vcpkg/downloads/bzip2-1.0.8.tar.gz
+-- Applying patch fix-import-export-macros.patch
+-- Using source at /home/kali/vcpkg/buildtrees/bzip2/src/bzip2-1-336d4794a3.clean
+-- Configuring x64-linux-compat
+-- Building x64-linux-compat-dbg
+-- Building x64-linux-compat-rel
+-- Fixing pkgconfig file: /home/kali/vcpkg/packages/bzip2_x64-linux-compat/lib/pkgconfig/bzip2.pc
+-- Fixing pkgconfig file: /home/kali/vcpkg/packages/bzip2_x64-linux-compat/debug/lib/pkgconfig/bzip2.pc
+-- Installing: /home/kali/vcpkg/packages/bzip2_x64-linux-compat/share/bzip2/copyright
+-- Adjusted RPATH of '/home/kali/vcpkg/packages/bzip2_x64-linux-compat/tools/bzip2/bzip2' (From '' -> To '$ORIGIN:$ORIGIN/../../lib')
+-- Adjusted RPATH of '/home/kali/vcpkg/packages/bzip2_x64-linux-compat/tools/bzip2/bzip2recover' (From '' -> To '$ORIGIN:$ORIGIN/../../lib')
+-- Performing post-build validation
+Starting submission of bzip2[core,tool]:x64-linux-compat@1.0.8#6 to 1 binary cache(s) in the background
+Elapsed time to handle bzip2:x64-linux-compat: 5.5 s
+Completed submission of liblzma:x64-linux-compat@5.8.5 to 1 binary cache(s) in 83.2 ms
+Completed submission of libxdmcp:x64-linux-compat@1.1.5#1 to 1 binary cache(s) in 9.18 ms
+Installing 5/24 libxau:x64-linux-compat@1.0.12#2...
+libxau:x64-linux-compat@1.0.12#2 package ABI: 920a728082f7f51a0367db0fcb5dbb750e2f7c8109ed8c1099d8401f580be7f1
+Building libxau:x64-linux-compat@1.0.12#2...
+/home/kali/Desktop/seraph/triplets/x64-linux-compat.cmake: info: loaded overlay triplet from here
+-- Utils and libraries provided by 'libxau' should be provided by your system! Install the required packages or force vcpkg libraries by setting X_VCPKG_FORCE_VCPKG_X_LIBRARIES in your triplet
+-- Skipping post-build validation due to VCPKG_POLICY_EMPTY_PACKAGE
+Starting submission of libxau:x64-linux-compat@1.0.12#2 to 1 binary cache(s) in the background
+Elapsed time to handle libxau:x64-linux-compat: 32.6 ms
+Installing 6/24 libxcb:x64-linux-compat@1.17.0...
+libxcb:x64-linux-compat@1.17.0 package ABI: 257956b80db97f933c8d532eaf480c404b11f5c75a9e522c6a0b8f6e0201289b
+Building libxcb:x64-linux-compat@1.17.0...
+/home/kali/Desktop/seraph/triplets/x64-linux-compat.cmake: info: loaded overlay triplet from here
+-- Utils and libraries provided by 'libxcb' should be provided by your system! Install the required packages or force vcpkg libraries by setting X_VCPKG_FORCE_VCPKG_X_LIBRARIES in your triplet
+-- Skipping post-build validation due to VCPKG_POLICY_EMPTY_PACKAGE
+Starting submission of libxcb:x64-linux-compat@1.17.0 to 1 binary cache(s) in the background
+Elapsed time to handle libxcb:x64-linux-compat: 51 ms
+Completed submission of bzip2[core,tool]:x64-linux-compat@1.0.8#6 to 1 binary cache(s) in 52.7 ms
+Completed submission of libxau:x64-linux-compat@1.0.12#2 to 1 binary cache(s) in 10.2 ms
+Installing 7/24 xorg-macros:x64-linux@1.20.2#1...
+xorg-macros:x64-linux@1.20.2#1 package ABI: 1c2e5c52c9a4dc3803b9d0cbce6db1df7234fa5500a24fa51f368a66d5fa0188
+Building xorg-macros:x64-linux@1.20.2#1...
+-- Utils and libraries provided by 'xorg-macros' should be provided by your system! Install the required packages or force vcpkg libraries by setting X_VCPKG_FORCE_VCPKG_X_LIBRARIES in your triplet
+-- Skipping post-build validation due to VCPKG_POLICY_EMPTY_PACKAGE
+Starting submission of xorg-macros:x64-linux@1.20.2#1 to 1 binary cache(s) in the background
+Elapsed time to handle xorg-macros:x64-linux: 19.8 ms
+Completed submission of libxcb:x64-linux-compat@1.17.0 to 1 binary cache(s) in 4.42 ms
+Completed submission of xorg-macros:x64-linux@1.20.2#1 to 1 binary cache(s) in 3.52 ms
+Installing 8/24 xtrans:x64-linux@1.6.0#1...
+xtrans:x64-linux@1.6.0#1 package ABI: 34cc7b007c801d817998b9caf302b598e0f6fc15f23bbdf48328b3b0ddfc5d55
+Building xtrans:x64-linux@1.6.0#1...
+-- Utils and libraries provided by 'xtrans' should be provided by your system! Install the required packages or force vcpkg libraries by setting X_VCPKG_FORCE_VCPKG_X_LIBRARIES in your triplet
+-- Skipping post-build validation due to VCPKG_POLICY_EMPTY_PACKAGE
+Starting submission of xtrans:x64-linux@1.6.0#1 to 1 binary cache(s) in the background
+Elapsed time to handle xtrans:x64-linux: 19 ms
+Installing 9/24 xproto:x64-linux@2021.5...
+xproto:x64-linux@2021.5 package ABI: 12fca74cb3a0c381d08bcf3859ebee854856e422dad424ac002374d8611284eb
+Building xproto:x64-linux@2021.5...
+-- Found Python version '3.13.14 at /usr/bin/python3'
+-- Using meson: /home/kali/vcpkg/downloads/tools/meson-1.12.1-673773/meson.py
+-- Utils and libraries provided by 'xproto' should be provided by your system! Install the required packages or force vcpkg libraries by setting X_VCPKG_FORCE_VCPKG_X_LIBRARIES in your triplet
+-- Skipping post-build validation due to VCPKG_POLICY_EMPTY_PACKAGE
+Starting submission of xproto:x64-linux@2021.5 to 1 binary cache(s) in the background
+Elapsed time to handle xproto:x64-linux: 19.1 ms
+Completed submission of xtrans:x64-linux@1.6.0#1 to 1 binary cache(s) in 2.44 ms
+Installing 10/24 xcb-util-m4:x64-linux@2022-07-01...
+xcb-util-m4:x64-linux@2022-07-01 package ABI: dd14dd306f4169a42cc903606b5d75dc1214446240926a54845f893b58528437
+Building xcb-util-m4:x64-linux@2022-07-01...
+-- Using cached util-xcb-util-m4-c617eee22ae5c285e79e81ec39ce96862fd3262f.tar.gz
+-- Cleaning sources at /home/kali/vcpkg/buildtrees/xcb-util-m4/src/862fd3262f-087f99c157.clean. Use --editable to skip cleaning for the packages you specify.
+-- Extracting source /home/kali/vcpkg/downloads/util-xcb-util-m4-c617eee22ae5c285e79e81ec39ce96862fd3262f.tar.gz
+-- Using source at /home/kali/vcpkg/buildtrees/xcb-util-m4/src/862fd3262f-087f99c157.clean
+-- Installing: /home/kali/vcpkg/packages/xcb-util-m4_x64-linux/share/xorg/aclocal/ax_compare_version.m4
+-- Installing: /home/kali/vcpkg/packages/xcb-util-m4_x64-linux/share/xorg/aclocal/xcb_util_common.m4
+-- Installing: /home/kali/vcpkg/packages/xcb-util-m4_x64-linux/share/xorg/aclocal/xcb_util_m4_with_include_path.m4
+-- Performing post-build validation
+Starting submission of xcb-util-m4:x64-linux@2022-07-01 to 1 binary cache(s) in the background
+Elapsed time to handle xcb-util-m4:x64-linux: 19.9 ms
+Completed submission of xproto:x64-linux@2021.5 to 1 binary cache(s) in 2.69 ms
+Installing 11/24 xcb-proto:x64-linux@1.17.0...
+xcb-proto:x64-linux@1.17.0 package ABI: 4f9612c54a9a7d5cb8a8dd5c0c70cf5178e23eb8dd9d1ad3c06334b7544ecabd
+Building xcb-proto:x64-linux@1.17.0...
+-- Utils and libraries provided by 'xcb-proto' should be provided by your system! Install the required packages or force vcpkg libraries by setting X_VCPKG_FORCE_VCPKG_X_LIBRARIES in your triplet
+-- Skipping post-build validation due to VCPKG_POLICY_EMPTY_PACKAGE
+Starting submission of xcb-proto:x64-linux@1.17.0 to 1 binary cache(s) in the background
+Elapsed time to handle xcb-proto:x64-linux: 18.4 ms
+Completed submission of xcb-util-m4:x64-linux@2022-07-01 to 1 binary cache(s) in 2.65 ms
+Installing 12/24 pthreads:x64-linux@3.0.0#14...
+pthreads:x64-linux@3.0.0#14 package ABI: f1b38ea93a0c5a62e00133cd1ab93f841e61f39b2440ffbe8f875d3195ebd46f
+Building pthreads:x64-linux@3.0.0#14...
+-- Skipping post-build validation due to VCPKG_POLICY_EMPTY_PACKAGE
+Starting submission of pthreads:x64-linux@3.0.0#14 to 1 binary cache(s) in the background
+Elapsed time to handle pthreads:x64-linux: 19.3 ms
+Completed submission of xcb-proto:x64-linux@1.17.0 to 1 binary cache(s) in 3.8 ms
+Installing 13/24 pthread:x64-linux@3.0.0#2...
+pthread:x64-linux@3.0.0#2 package ABI: 478b75e232855d175d17aa3f256f78e821902299fa4d4c1ca2077e40dfa698f1
+Building pthread:x64-linux@3.0.0#2...
+-- Skipping post-build validation due to VCPKG_POLICY_EMPTY_PACKAGE
+Starting submission of pthread:x64-linux@3.0.0#2 to 1 binary cache(s) in the background
+Elapsed time to handle pthread:x64-linux: 16.8 ms
+Completed submission of pthreads:x64-linux@3.0.0#14 to 1 binary cache(s) in 6.6 ms
+Installing 14/24 pthread-stubs:x64-linux@0.5#1...
+pthread-stubs:x64-linux@0.5#1 package ABI: d9609dcb8b451d8219e73381c437763b4fbb0c10668f303b43307ec846ade9ac
+Building pthread-stubs:x64-linux@0.5#1...
+-- Using cached lib-pthread-stubs-libpthread-stubs-0.5.tar.gz
+-- Cleaning sources at /home/kali/vcpkg/buildtrees/pthread-stubs/src/-stubs-0.5-7e5f48aab9.clean. Use --editable to skip cleaning for the packages you specify.
+-- Extracting source /home/kali/vcpkg/downloads/lib-pthread-stubs-libpthread-stubs-0.5.tar.gz
+-- Using source at /home/kali/vcpkg/buildtrees/pthread-stubs/src/-stubs-0.5-7e5f48aab9.clean
+-- Getting CMake variables for x64-linux
+-- Loading CMake variables from /home/kali/vcpkg/buildtrees/pthread-stubs/cmake-get-vars_C_CXX-x64-linux.cmake.log
+-- Generating configure for x64-linux
+-- Finished generating configure for x64-linux
+-- Configuring x64-linux-dbg
+-- Configuring x64-linux-rel
+-- Building/Installing x64-linux-dbg
+-- Making target 'all' for x64-linux-dbg
+-- Making target 'install' for x64-linux-dbg
+-- Building/Installing x64-linux-rel
+-- Making target 'all' for x64-linux-rel
+-- Making target 'install' for x64-linux-rel
+-- Fixing pkgconfig file: /home/kali/vcpkg/packages/pthread-stubs_x64-linux/lib/pkgconfig/pthread-stubs.pc
+-- Fixing pkgconfig file: /home/kali/vcpkg/packages/pthread-stubs_x64-linux/debug/lib/pkgconfig/pthread-stubs.pc
+-- Installing: /home/kali/vcpkg/packages/pthread-stubs_x64-linux/share/pthread-stubs/copyright
+-- Performing post-build validation
+Starting submission of pthread-stubs:x64-linux@0.5#1 to 1 binary cache(s) in the background
+Elapsed time to handle pthread-stubs:x64-linux: 5.3 s
+Completed submission of pthread:x64-linux@3.0.0#2 to 1 binary cache(s) in 2.19 ms
+Installing 15/24 liblzma:x64-linux@5.8.5...
+liblzma:x64-linux@5.8.5 package ABI: e8a21138fd9e0136a5163b435fcf8baaa050faa02a379af118dd36026ccb4d84
+Building liblzma:x64-linux@5.8.5...
+-- Using cached tukaani-project-xz-v5.8.5.tar.gz
+-- Cleaning sources at /home/kali/vcpkg/buildtrees/liblzma/src/v5.8.5-ddd35cd76e.clean. Use --editable to skip cleaning for the packages you specify.
+-- Extracting source /home/kali/vcpkg/downloads/tukaani-project-xz-v5.8.5.tar.gz
+-- Applying patch build-tools.patch
+-- Using source at /home/kali/vcpkg/buildtrees/liblzma/src/v5.8.5-ddd35cd76e.clean
+-- Configuring x64-linux
+-- Building x64-linux-dbg
+-- Building x64-linux-rel
+-- Fixing pkgconfig file: /home/kali/vcpkg/packages/liblzma_x64-linux/lib/pkgconfig/liblzma.pc
+-- Fixing pkgconfig file: /home/kali/vcpkg/packages/liblzma_x64-linux/debug/lib/pkgconfig/liblzma.pc
+-- Installing: /home/kali/vcpkg/packages/liblzma_x64-linux/share/liblzma/copyright
+-- Performing post-build validation
+Starting submission of liblzma:x64-linux@5.8.5 to 1 binary cache(s) in the background
+Elapsed time to handle liblzma:x64-linux: 10 s
+Completed submission of pthread-stubs:x64-linux@0.5#1 to 1 binary cache(s) in 2.58 ms
+Installing 16/24 libxdmcp:x64-linux@1.1.5#1...
+libxdmcp:x64-linux@1.1.5#1 package ABI: 2b8b3b5a0935bc86e1702044a956912357907d9b0ce97cd2179013e676593918
+Building libxdmcp:x64-linux@1.1.5#1...
+-- Utils and libraries provided by 'libxdmcp' should be provided by your system! Install the required packages or force vcpkg libraries by setting X_VCPKG_FORCE_VCPKG_X_LIBRARIES in your triplet
+-- Skipping post-build validation due to VCPKG_POLICY_EMPTY_PACKAGE
+Starting submission of libxdmcp:x64-linux@1.1.5#1 to 1 binary cache(s) in the background
+Elapsed time to handle libxdmcp:x64-linux: 67.4 ms
+Completed submission of liblzma:x64-linux@5.8.5 to 1 binary cache(s) in 66.8 ms
+Installing 17/24 bzip2[core,tool]:x64-linux@1.0.8#6...
+bzip2[core,tool]:x64-linux@1.0.8#6 package ABI: 9ff1406043fb1d3e9ad102ff11c437269938ae042df12e947ed1d2795282a0ca
+Building bzip2[core,tool]:x64-linux@1.0.8#6...
+-- Using cached bzip2-1.0.8.tar.gz
+-- Cleaning sources at /home/kali/vcpkg/buildtrees/bzip2/src/bzip2-1-336d4794a3.clean. Use --editable to skip cleaning for the packages you specify.
+-- Extracting source /home/kali/vcpkg/downloads/bzip2-1.0.8.tar.gz
+-- Applying patch fix-import-export-macros.patch
+-- Using source at /home/kali/vcpkg/buildtrees/bzip2/src/bzip2-1-336d4794a3.clean
+-- Configuring x64-linux
+-- Building x64-linux-dbg
+-- Building x64-linux-rel
+-- Fixing pkgconfig file: /home/kali/vcpkg/packages/bzip2_x64-linux/lib/pkgconfig/bzip2.pc
+-- Fixing pkgconfig file: /home/kali/vcpkg/packages/bzip2_x64-linux/debug/lib/pkgconfig/bzip2.pc
+-- Installing: /home/kali/vcpkg/packages/bzip2_x64-linux/share/bzip2/copyright
+-- Adjusted RPATH of '/home/kali/vcpkg/packages/bzip2_x64-linux/tools/bzip2/bzip2' (From '' -> To '$ORIGIN:$ORIGIN/../../lib')
+-- Adjusted RPATH of '/home/kali/vcpkg/packages/bzip2_x64-linux/tools/bzip2/bzip2recover' (From '' -> To '$ORIGIN:$ORIGIN/../../lib')
+-- Performing post-build validation
+Starting submission of bzip2[core,tool]:x64-linux@1.0.8#6 to 1 binary cache(s) in the background
+Elapsed time to handle bzip2:x64-linux: 4.1 s
+Completed submission of libxdmcp:x64-linux@1.1.5#1 to 1 binary cache(s) in 7.36 ms
+Installing 18/24 libxau:x64-linux@1.0.12#2...
+libxau:x64-linux@1.0.12#2 package ABI: fcd6e83db62583c9c34334d915b58a250cc872356e47d0ddb89b25d2ad8c7b3e
+Building libxau:x64-linux@1.0.12#2...
+-- Utils and libraries provided by 'libxau' should be provided by your system! Install the required packages or force vcpkg libraries by setting X_VCPKG_FORCE_VCPKG_X_LIBRARIES in your triplet
+-- Skipping post-build validation due to VCPKG_POLICY_EMPTY_PACKAGE
+Starting submission of libxau:x64-linux@1.0.12#2 to 1 binary cache(s) in the background
+Elapsed time to handle libxau:x64-linux: 19 ms
+Installing 19/24 libxcb:x64-linux@1.17.0...
+libxcb:x64-linux@1.17.0 package ABI: f39717fb915810d3037267d0701bcba2a11a019546688820dbcd6bfa9f36156f
+Building libxcb:x64-linux@1.17.0...
+-- Utils and libraries provided by 'libxcb' should be provided by your system! Install the required packages or force vcpkg libraries by setting X_VCPKG_FORCE_VCPKG_X_LIBRARIES in your triplet
+-- Skipping post-build validation due to VCPKG_POLICY_EMPTY_PACKAGE
+Starting submission of libxcb:x64-linux@1.17.0 to 1 binary cache(s) in the background
+Elapsed time to handle libxcb:x64-linux: 16 ms
+Completed submission of bzip2[core,tool]:x64-linux@1.0.8#6 to 1 binary cache(s) in 21.6 ms
+Completed submission of libxau:x64-linux@1.0.12#2 to 1 binary cache(s) in 6.65 ms
+Installing 20/24 libx11:x64-linux@1.8.14...
+libx11:x64-linux@1.8.14 package ABI: 9bf516e27e482902136067868eae50eb16fde2bd14e1b9bc1dc654825ed38b6a
+Building libx11:x64-linux@1.8.14...
+-- Utils and libraries provided by 'libx11' should be provided by your system! Install the required packages or force vcpkg libraries by setting X_VCPKG_FORCE_VCPKG_X_LIBRARIES in your triplet
+-- Skipping post-build validation due to VCPKG_POLICY_EMPTY_PACKAGE
+Starting submission of libx11:x64-linux@1.8.14 to 1 binary cache(s) in the background
+Elapsed time to handle libx11:x64-linux: 16.8 ms
+Completed submission of libxcb:x64-linux@1.17.0 to 1 binary cache(s) in 2.53 ms
+Installing 21/24 libx11:x64-linux-compat@1.8.14...
+libx11:x64-linux-compat@1.8.14 package ABI: add5567f93d6c9358ef84bf94780ec0cdad6a17c8efad4a5421ecf02b9857f23
+Building libx11:x64-linux-compat@1.8.14...
+/home/kali/Desktop/seraph/triplets/x64-linux-compat.cmake: info: loaded overlay triplet from here
+-- Utils and libraries provided by 'libx11' should be provided by your system! Install the required packages or force vcpkg libraries by setting X_VCPKG_FORCE_VCPKG_X_LIBRARIES in your triplet
+-- Skipping post-build validation due to VCPKG_POLICY_EMPTY_PACKAGE
+Starting submission of libx11:x64-linux-compat@1.8.14 to 1 binary cache(s) in the background
+Elapsed time to handle libx11:x64-linux-compat: 21.2 ms
+Completed submission of libx11:x64-linux@1.8.14 to 1 binary cache(s) in 3.2 ms
+Installing 22/24 glfw3:x64-linux-compat@3.5.1...
+glfw3:x64-linux-compat@3.5.1 package ABI: 5250b0fcb4c6cd885714f78800e167a3b137909cf69fc7535e847fb70baaf14e
+Building glfw3:x64-linux-compat@3.5.1...
+/home/kali/Desktop/seraph/triplets/x64-linux-compat.cmake: info: loaded overlay triplet from here
+Downloading https://github.com/glfw/glfw/archive/3.5.1.tar.gz -> glfw-glfw-3.5.1.tar.gz
+Successfully downloaded glfw-glfw-3.5.1.tar.gz
+-- Extracting source /home/kali/vcpkg/downloads/glfw-glfw-3.5.1.tar.gz
+-- Using source at /home/kali/vcpkg/buildtrees/glfw3/src/3.5.1-1256661d11.clean
+GLFW3 currently requires the following libraries from the system package manager:
+    xinerama
+    xcursor
+    xorg
+    libglu1-mesa
+    pkg-config
+
+These can be installed on Ubuntu systems via sudo apt install libxinerama-dev libxcursor-dev xorg-dev libglu1-mesa-dev pkg-config
+
+Alternatively, when targeting the Wayland display server, use the packages listed in the GLFW documentation here:
+
+https://www.glfw.org/docs/3.3/compile.html#compile_deps_wayland
+-- Configuring x64-linux-compat
+-- Building x64-linux-compat-dbg
+-- Building x64-linux-compat-rel
+-- Fixing pkgconfig file: /home/kali/vcpkg/packages/glfw3_x64-linux-compat/lib/pkgconfig/glfw3.pc
+-- Fixing pkgconfig file: /home/kali/vcpkg/packages/glfw3_x64-linux-compat/debug/lib/pkgconfig/glfw3.pc
+-- Installing: /home/kali/vcpkg/packages/glfw3_x64-linux-compat/share/glfw3/copyright
+-- Performing post-build validation
+Starting submission of glfw3:x64-linux-compat@3.5.1 to 1 binary cache(s) in the background
+Elapsed time to handle glfw3:x64-linux-compat: 5.3 s
+Completed submission of libx11:x64-linux-compat@1.8.14 to 1 binary cache(s) in 2.28 ms
+Installing 23/24 glm:x64-linux-compat@1.0.3...
+glm:x64-linux-compat@1.0.3 package ABI: 474811eb6aabece530a046cb40b8d390032a533c5a0106454cdc7706bd02c06e
+Building glm:x64-linux-compat@1.0.3...
+/home/kali/Desktop/seraph/triplets/x64-linux-compat.cmake: info: loaded overlay triplet from here
+Downloading https://github.com/g-truc/glm/archive/1.0.3.tar.gz -> g-truc-glm-1.0.3.tar.gz
+Successfully downloaded g-truc-glm-1.0.3.tar.gz
+-- Extracting source /home/kali/vcpkg/downloads/g-truc-glm-1.0.3.tar.gz
+-- Using source at /home/kali/vcpkg/buildtrees/glm/src/1.0.3-65552ff9f1.clean
+-- Configuring x64-linux-compat
+-- Building x64-linux-compat-dbg
+-- Building x64-linux-compat-rel
+-- Installing: /home/kali/vcpkg/packages/glm_x64-linux-compat/share/glm/copyright
+-- Installing: /home/kali/vcpkg/packages/glm_x64-linux-compat/share/glm/usage
+-- Performing post-build validation
+Starting submission of glm:x64-linux-compat@1.0.3 to 1 binary cache(s) in the background
+Elapsed time to handle glm:x64-linux-compat: 7.1 s
+Completed submission of glfw3:x64-linux-compat@3.5.1 to 1 binary cache(s) in 119 ms
+Installing 24/24 imgui[core,glfw-binding,opengl3-binding]:x64-linux-compat@1.93.1...
+imgui[core,glfw-binding,opengl3-binding]:x64-linux-compat@1.93.1 package ABI: 7e3aaaea37dbc570feece7f5e864f3952574ea57e9e977ab840f8df586444d81
+Building imgui[core,glfw-binding,opengl3-binding]:x64-linux-compat@1.93.1...
+/home/kali/Desktop/seraph/triplets/x64-linux-compat.cmake: info: loaded overlay triplet from here
+Downloading https://github.com/ocornut/imgui/archive/v1.93.1.tar.gz -> ocornut-imgui-v1.93.1.tar.gz
+Successfully downloaded ocornut-imgui-v1.93.1.tar.gz
+-- Extracting source /home/kali/vcpkg/downloads/ocornut-imgui-v1.93.1.tar.gz
+-- Using source at /home/kali/vcpkg/buildtrees/imgui/src/v1.93.1-4cde70f38a.clean
+-- Configuring x64-linux-compat
+-- Building x64-linux-compat-dbg
+-- Building x64-linux-compat-rel
+Downloading https://raw.githubusercontent.com/bluescan/proggyfonts/139ec08a38096161291792313ef5803fc4f0e37b/LICENSE -> imgui-proggyclean-license-139ec08a38096161291792313ef5803fc4f0e37b.txt
+Successfully downloaded imgui-proggyclean-license-139ec08a38096161291792313ef5803fc4f0e37b.txt
+Downloading https://raw.githubusercontent.com/ocornut/proggyforever/f8868ba43bb42c4d88454d03ad81cbd139789f72/LICENSE.txt -> imgui-proggyforever-license-f8868ba43bb42c4d88454d03ad81cbd139789f72.txt
+Successfully downloaded imgui-proggyforever-license-f8868ba43bb42c4d88454d03ad81cbd139789f72.txt
+-- Performing post-build validation
+Starting submission of imgui[core,glfw-binding,opengl3-binding]:x64-linux-compat@1.93.1 to 1 binary cache(s) in the background
+Elapsed time to handle imgui:x64-linux-compat: 16 s
+Installed contents are licensed to you by owners. Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+Some packages did not declare an SPDX license. Check the `copyright` file for each package for more information about their licensing.
+Packages installed in this vcpkg installation declare the following licenses:
+0BSD
+Apache-2.0
+MIT
+MIT-open-group
+X11-distribute-modifications-variant
+Zlib
+bzip2-1.0.6
+glad provides CMake targets:
+
+  # this is heuristically generated, and may not be correct
+  find_package(glad CONFIG REQUIRED)
+  target_link_libraries(main PRIVATE glad::glad)
+
+glfw3 provides CMake targets:
+
+  # this is heuristically generated, and may not be correct
+  find_package(glfw3 CONFIG REQUIRED)
+  target_link_libraries(main PRIVATE glfw)
+
+glfw3 provides pkg-config modules:
+
+  # A multi-platform library for OpenGL, window and input
+  glfw3
+
+The package glm provides CMake targets:
+
+    find_package(glm CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE glm::glm)
+
+    # Or use the header-only version
+    find_package(glm CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE glm::glm-header-only)
+
+imgui provides CMake targets:
+
+  # this is heuristically generated, and may not be correct
+  find_package(imgui CONFIG REQUIRED)
+  target_link_libraries(main PRIVATE imgui::imgui)
+
+joltphysics provides CMake targets:
+
+    find_package(Jolt CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE Jolt::Jolt)
+
+When linking manually, use Jolt from lib for Release or Joltd from debug/lib
+for Debug. Define JPH_DEBUG when compiling against Joltd only.
+
+The package nlohmann-json provides CMake targets:
+
+    find_package(nlohmann_json CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE nlohmann_json::nlohmann_json)
+
+The package nlohmann-json can be configured to not provide implicit conversions via a custom triplet file:
+
+    set(nlohmann-json_IMPLICIT_CONVERSIONS OFF)
+
+For more information, see the docs here:
+    
+    https://json.nlohmann.me/api/macros/json_use_implicit_conversions/
+
+Completed submission of glm:x64-linux-compat@1.0.3 to 1 binary cache(s) in 159 ms
+Waiting for 1 remaining binary cache submissions...
+Completed submission of imgui[core,glfw-binding,opengl3-binding]:x64-linux-compat@1.93.1 to 1 binary cache(s) in 323 ms (1/1)
+All requested installations completed successfully in: 1.2 min

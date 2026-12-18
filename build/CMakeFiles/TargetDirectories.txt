@@ -1,0 +1,3 @@
+/home/kali/Desktop/seraph/build/CMakeFiles/engine_proto.dir
+/home/kali/Desktop/seraph/build/CMakeFiles/edit_cache.dir
+/home/kali/Desktop/seraph/build/CMakeFiles/rebuild_cache.dir

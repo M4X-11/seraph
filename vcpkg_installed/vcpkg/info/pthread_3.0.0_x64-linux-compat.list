@@ -1,0 +1,5 @@
+x64-linux-compat/
+x64-linux-compat/share/
+x64-linux-compat/share/pthread/
+x64-linux-compat/share/pthread/vcpkg.spdx.json
+x64-linux-compat/share/pthread/vcpkg_abi_info.txt

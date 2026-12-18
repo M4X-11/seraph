@@ -1,0 +1,5 @@
+x64-linux-compat/
+x64-linux-compat/share/
+x64-linux-compat/share/libxau/
+x64-linux-compat/share/libxau/vcpkg.spdx.json
+x64-linux-compat/share/libxau/vcpkg_abi_info.txt

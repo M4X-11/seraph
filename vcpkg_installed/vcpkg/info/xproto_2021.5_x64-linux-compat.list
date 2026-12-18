@@ -1,0 +1,5 @@
+x64-linux-compat/
+x64-linux-compat/share/
+x64-linux-compat/share/xproto/
+x64-linux-compat/share/xproto/vcpkg.spdx.json
+x64-linux-compat/share/xproto/vcpkg_abi_info.txt

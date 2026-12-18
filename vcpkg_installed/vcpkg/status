@@ -1,0 +1,569 @@
+Package: vcpkg-cmake
+Version: 2026-11-09
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 531c06b19161af87f3cdc30e0a95807c89654e2638ca22338e320ef64405bbfd
+Status: install ok installed
+
+Package: vcpkg-cmake-get-vars
+Version: 2026-12-07
+Depends: vcpkg-cmake
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 8a7e60066c7a80050a858084b69ccf052383e7f61072e1963425ad1c4254dacc
+Status: install ok installed
+
+Package: vcpkg-cmake-config
+Version: 2026-07-21
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 02cf891ac5f08ce6208d6610f1d6f3a280b40740272abdd85497794b39ec2c7c
+Status: install ok installed
+
+Package: joltphysics
+Version: 5.7.0
+Depends: vcpkg-cmake:x64-linux, vcpkg-cmake-config:x64-linux, vcpkg-cmake-get-vars:x64-linux
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: ba125a36f7641b0392bb2b5c2646d22c66f5cdebb9aebe6d7b861b591a70ad0e
+Description: A multi core friendly rigid body physics and collision detection library suitable for games and VR applications
+Status: install ok installed
+
+Package: nlohmann-json
+Version: 3.12.0
+Port-Version: 2
+Depends: vcpkg-cmake:x64-linux, vcpkg-cmake-config:x64-linux
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: 7bc25d671e87245f9691e5aafb3e02222ae00c61a9142d34146a66713a4ed435
+Description: JSON for Modern C++
+Status: install ok installed
+
+Package: egl-registry
+Version: 2026-11-06
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: 725bf05408977ccb79a581f3fdeff5928c851a0d8913fea8109da2e82c747f55
+Description: EGL API and Extension Registry
+Status: install ok installed
+
+Package: opengl-registry
+Version: 2026-08-03
+Depends: egl-registry
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: 457b822d7ca759ee95cad612b61b9bf9dfdacca01010db9f3523af1c6ba92808
+Description: OpenGL, OpenGL ES, and OpenGL ES-SC API and Extension Registry
+Status: install ok installed
+
+Package: glad
+Version: 0.1.36
+Depends: egl-registry, opengl-registry, vcpkg-cmake:x64-linux, vcpkg-cmake-config:x64-linux
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: bb20ff43718730dca51e7ec4a9c84a52d6a7c91d9d1b130928285fc25b5c0362
+Description: Multi-Language Vulkan/GL/GLES/EGL/GLX/WGL Loader-Generator based on the official specs.
+Default-Features: loader
+Status: install ok installed
+
+Package: glad
+Feature: loader
+Architecture: x64-linux-compat
+Multi-Arch: same
+Description: Generate loader logic.
+Status: install ok installed
+
+Package: vcpkg-make
+Version: 2026-12-07
+Depends: vcpkg-cmake-get-vars
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 07ef226bd6c0cb7a98413d912834330f21f5fb2d4137aa32e283474865e08282
+Status: install ok installed
+
+Package: xorg-macros
+Version: 1.20.2
+Port-Version: 1
+Depends: vcpkg-make:x64-linux
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: a80c73b8bbcf1ab59bd4c970d75858374e42f7d680216b6cdcc60057491523d1
+Description: X.org macros utilities.
+Status: install ok installed
+
+Package: xtrans
+Version: 1.6.0
+Port-Version: 1
+Depends: vcpkg-make:x64-linux, xorg-macros
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: bd7a6def38fa1c9fdd9ff61fad501bc4db83f94d8fba699e1d70137371f58ba6
+Description: xtrans - X Network Transport layer shared code
+Status: install ok installed
+
+Package: vcpkg-tool-meson
+Version: 1.12.1
+Port-Version: 2
+Depends: vcpkg-cmake-get-vars
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 58f25363ead9b85e4a7b7b4bfccdbd9c77f4babb29f13dedef71738e88741ef4
+Description: Meson build system
+Status: install ok installed
+
+Package: zlib
+Version: 1.4
+Depends: vcpkg-cmake:x64-linux, vcpkg-cmake-config:x64-linux
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: 86a3f014e3da7d619006070babe86902df7a66793148d20f126371ebb23b270e
+Description: A compression library
+Status: install ok installed
+
+Package: libiconv
+Version: 1.19.1
+Depends: vcpkg-make:x64-linux
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: 55b77294f13ddef4cf35ab77c6a1cc9b4a4a8072c9eb83e2efef826a5dce4334
+Description: iconv() text conversion.
+    This port installs GNU libiconv if the system C runtime doesn't provide a suitable iconv() implementation.
+Status: install ok installed
+
+Package: libxml2
+Version: 2.15.4
+Depends: vcpkg-cmake:x64-linux, vcpkg-cmake-config:x64-linux
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: def61d44f0e8d052fa2c5a52e7fdc7312dde16f8a50f4d57ec8839e3a6932ab6
+Description: Libxml2 is the XML C parser and toolkit developed for the Gnome project (but usable outside of the Gnome platform).
+Default-Features: iconv, zlib
+Status: install ok installed
+
+Package: libxml2
+Feature: iconv
+Depends: libiconv
+Architecture: x64-linux-compat
+Multi-Arch: same
+Description: Add ICONV support
+Status: install ok installed
+
+Package: libxml2
+Feature: zlib
+Depends: zlib
+Architecture: x64-linux-compat
+Multi-Arch: same
+Description: Use ZLib
+Status: install ok installed
+
+Package: libxslt
+Version: 1.1.45
+Depends: libxml2, vcpkg-cmake:x64-linux, vcpkg-cmake-config:x64-linux
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: eec907b17d341a0ad47714d5a4709cd24ee58f11d79a15c3e7642c08ea8a6f25
+Description: Libxslt is a XSLT library implemented in C for XSLT 1.0 and most of EXSLT
+Default-Features: profiler, thread
+Status: install ok installed
+
+Package: libxslt
+Feature: profiler
+Architecture: x64-linux-compat
+Multi-Arch: same
+Description: Build with profiling support
+Status: install ok installed
+
+Package: libxslt
+Feature: thread
+Architecture: x64-linux-compat
+Multi-Arch: same
+Description: Enable multi-threading support
+Status: install ok installed
+
+Package: xproto
+Version: 2021.5
+Depends: libxslt, vcpkg-tool-meson:x64-linux, xorg-macros
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: 462e92ad826058073fd76c3db9fc2b0e7c1cc4f618ee4169f70986c09c6e6f44
+Description: X Window System unified protocol definitions
+Status: install ok installed
+
+Package: zlib
+Version: 1.4
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 970657efbd977b944bd46d17e5166355679b7f6745ab7308df49f97feb8b40b1
+Description: A compression library
+Status: install ok installed
+
+Package: libiconv
+Version: 1.19.1
+Depends: vcpkg-make
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 50b0d6a18d72ec52503bbe14c8704545a182535e3ce8cf594d3ac51ac82c73f4
+Description: iconv() text conversion.
+    This port installs GNU libiconv if the system C runtime doesn't provide a suitable iconv() implementation.
+Status: install ok installed
+
+Package: libxml2
+Version: 2.15.4
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-linux
+Multi-Arch: same
+Abi: b7596dd90abffbb3a54dfe726156b172f53b4e5917ff9cbdb7410ce68a978e3a
+Description: Libxml2 is the XML C parser and toolkit developed for the Gnome project (but usable outside of the Gnome platform).
+Default-Features: iconv, zlib
+Status: install ok installed
+
+Package: libxml2
+Feature: iconv
+Depends: libiconv
+Architecture: x64-linux
+Multi-Arch: same
+Description: Add ICONV support
+Status: install ok installed
+
+Package: libxml2
+Feature: tools
+Architecture: x64-linux
+Multi-Arch: same
+Description: Build tools
+Status: install ok installed
+
+Package: libxml2
+Feature: zlib
+Depends: zlib
+Architecture: x64-linux
+Multi-Arch: same
+Description: Use ZLib
+Status: install ok installed
+
+Package: libxslt
+Version: 1.1.45
+Depends: libxml2, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-linux
+Multi-Arch: same
+Abi: b1368f0af157bbf1fb9409762118d573ddb0901448a9b2865a45244585b12dce
+Description: Libxslt is a XSLT library implemented in C for XSLT 1.0 and most of EXSLT
+Default-Features: profiler, thread
+Status: install ok installed
+
+Package: libxslt
+Feature: profiler
+Architecture: x64-linux
+Multi-Arch: same
+Description: Build with profiling support
+Status: install ok installed
+
+Package: libxslt
+Feature: thread
+Architecture: x64-linux
+Multi-Arch: same
+Description: Enable multi-threading support
+Status: install ok installed
+
+Package: libxslt
+Feature: tools
+Architecture: x64-linux
+Multi-Arch: same
+Description: Build the utilities
+Status: install ok installed
+
+Package: xcb-util-m4
+Version: 2022-07-01
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: b07eb281d4afc7d0bf3b66271e13d3a276477ce161fcbba831efc934aedba000
+Description: GNU autoconf macros shared across XCB projects
+Status: install ok installed
+
+Package: xcb-proto
+Version: 1.17.0
+Depends: libxml2:x64-linux, vcpkg-make:x64-linux, xorg-macros
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: 68c2564171b59e12d3d0526d7acc93d61aa4ef2272ee3782f63dbd72498f8a35
+Description: XML-XCB protocol descriptions used by libxcb for the X11 protocol & extensions
+Status: install ok installed
+
+Package: pthreads
+Version: 3.0.0
+Port-Version: 14
+Depends: vcpkg-cmake-config:x64-linux
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: 38f02bdaf538ec70f85cb6b8687cdd854c4d65c065394ed7dc3a093105562329
+Description: Meta-package that provides PThreads4W on Windows, or assumes presence of system pthreads on POSIX systems.
+Status: install ok installed
+
+Package: pthread
+Version: 3.0.0
+Port-Version: 2
+Depends: pthreads
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: 47ed0bdf6136ea6d962d21ba876a16424a42d07eb0d10f09951a03314dbdd34b
+Description: empty package, linking to other port
+Status: install ok installed
+
+Package: pthread-stubs
+Version: 0.5
+Port-Version: 1
+Depends: pthread, vcpkg-make:x64-linux
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: e146d77a622d748231af83f4c77c97573243e3dca14bcb87b6eff75ea32afac3
+Description: Stub replacements for POSIX Threads functions.
+Status: install ok installed
+
+Package: liblzma
+Version: 5.8.5
+Depends: vcpkg-cmake:x64-linux, vcpkg-cmake-config:x64-linux
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: 9f41aab390c22959d8b05f7613840a9b967b0c347e893c108879b513f225c3fe
+Description: Compression library with an API similar to that of zlib.
+Status: install ok installed
+
+Package: libxdmcp
+Version: 1.1.5
+Port-Version: 1
+Depends: liblzma, vcpkg-make:x64-linux, xorg-macros, xproto
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: f2fa83249ede1900907c554b0f6998a0bc17b4d88ea0a0dbf15a16aecd74144c
+Description: X Display Manager Control Protocol library
+Status: install ok installed
+
+Package: bzip2
+Version: 1.0.8
+Port-Version: 6
+Depends: vcpkg-cmake:x64-linux
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: e88c390ac41f11f70684072af44d4125a30270f5d870f23dc8375a64b62525c6
+Description: bzip2 is a freely available, patent free, high-quality data compressor. It typically compresses files to within 10% to 15% of the best available techniques (the PPM family of statistical compressors), whilst being around twice as fast at compression and six times faster at decompression.
+Default-Features: tool
+Status: install ok installed
+
+Package: bzip2
+Feature: tool
+Architecture: x64-linux-compat
+Multi-Arch: same
+Description: Builds bzip2 executable
+Status: install ok installed
+
+Package: libxau
+Version: 1.0.12
+Port-Version: 2
+Depends: bzip2, vcpkg-make:x64-linux, xorg-macros, xproto
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: 920a728082f7f51a0367db0fcb5dbb750e2f7c8109ed8c1099d8401f580be7f1
+Description: Functions for handling Xauthority files and entries.
+Status: install ok installed
+
+Package: libxcb
+Version: 1.17.0
+Depends: libxau, libxdmcp, libxslt:x64-linux, pthread-stubs, vcpkg-make:x64-linux, xcb-proto, xcb-util-m4, xorg-macros
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: 257956b80db97f933c8d532eaf480c404b11f5c75a9e522c6a0b8f6e0201289b
+Description: C interface to the X Window System protocol, which replaces the traditional Xlib interface.
+Status: install ok installed
+
+Package: xorg-macros
+Version: 1.20.2
+Port-Version: 1
+Depends: vcpkg-make
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 1c2e5c52c9a4dc3803b9d0cbce6db1df7234fa5500a24fa51f368a66d5fa0188
+Description: X.org macros utilities.
+Status: install ok installed
+
+Package: xtrans
+Version: 1.6.0
+Port-Version: 1
+Depends: vcpkg-make, xorg-macros
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 34cc7b007c801d817998b9caf302b598e0f6fc15f23bbdf48328b3b0ddfc5d55
+Description: xtrans - X Network Transport layer shared code
+Status: install ok installed
+
+Package: xproto
+Version: 2021.5
+Depends: libxslt, vcpkg-tool-meson, xorg-macros
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 12fca74cb3a0c381d08bcf3859ebee854856e422dad424ac002374d8611284eb
+Description: X Window System unified protocol definitions
+Status: install ok installed
+
+Package: xcb-util-m4
+Version: 2022-07-01
+Architecture: x64-linux
+Multi-Arch: same
+Abi: dd14dd306f4169a42cc903606b5d75dc1214446240926a54845f893b58528437
+Description: GNU autoconf macros shared across XCB projects
+Status: install ok installed
+
+Package: xcb-proto
+Version: 1.17.0
+Depends: libxml2, vcpkg-make, xorg-macros
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 4f9612c54a9a7d5cb8a8dd5c0c70cf5178e23eb8dd9d1ad3c06334b7544ecabd
+Description: XML-XCB protocol descriptions used by libxcb for the X11 protocol & extensions
+Status: install ok installed
+
+Package: pthreads
+Version: 3.0.0
+Port-Version: 14
+Depends: vcpkg-cmake-config
+Architecture: x64-linux
+Multi-Arch: same
+Abi: f1b38ea93a0c5a62e00133cd1ab93f841e61f39b2440ffbe8f875d3195ebd46f
+Description: Meta-package that provides PThreads4W on Windows, or assumes presence of system pthreads on POSIX systems.
+Status: install ok installed
+
+Package: pthread
+Version: 3.0.0
+Port-Version: 2
+Depends: pthreads
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 478b75e232855d175d17aa3f256f78e821902299fa4d4c1ca2077e40dfa698f1
+Description: empty package, linking to other port
+Status: install ok installed
+
+Package: pthread-stubs
+Version: 0.5
+Port-Version: 1
+Depends: pthread, vcpkg-make
+Architecture: x64-linux
+Multi-Arch: same
+Abi: d9609dcb8b451d8219e73381c437763b4fbb0c10668f303b43307ec846ade9ac
+Description: Stub replacements for POSIX Threads functions.
+Status: install ok installed
+
+Package: liblzma
+Version: 5.8.5
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-linux
+Multi-Arch: same
+Abi: e8a21138fd9e0136a5163b435fcf8baaa050faa02a379af118dd36026ccb4d84
+Description: Compression library with an API similar to that of zlib.
+Status: install ok installed
+
+Package: libxdmcp
+Version: 1.1.5
+Port-Version: 1
+Depends: liblzma, vcpkg-make, xorg-macros, xproto
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 2b8b3b5a0935bc86e1702044a956912357907d9b0ce97cd2179013e676593918
+Description: X Display Manager Control Protocol library
+Status: install ok installed
+
+Package: bzip2
+Version: 1.0.8
+Port-Version: 6
+Depends: vcpkg-cmake
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 9ff1406043fb1d3e9ad102ff11c437269938ae042df12e947ed1d2795282a0ca
+Description: bzip2 is a freely available, patent free, high-quality data compressor. It typically compresses files to within 10% to 15% of the best available techniques (the PPM family of statistical compressors), whilst being around twice as fast at compression and six times faster at decompression.
+Default-Features: tool
+Status: install ok installed
+
+Package: bzip2
+Feature: tool
+Architecture: x64-linux
+Multi-Arch: same
+Description: Builds bzip2 executable
+Status: install ok installed
+
+Package: libxau
+Version: 1.0.12
+Port-Version: 2
+Depends: bzip2, vcpkg-make, xorg-macros, xproto
+Architecture: x64-linux
+Multi-Arch: same
+Abi: fcd6e83db62583c9c34334d915b58a250cc872356e47d0ddb89b25d2ad8c7b3e
+Description: Functions for handling Xauthority files and entries.
+Status: install ok installed
+
+Package: libxcb
+Version: 1.17.0
+Depends: libxau, libxdmcp, libxslt, pthread-stubs, vcpkg-make, xcb-proto, xcb-util-m4, xorg-macros
+Architecture: x64-linux
+Multi-Arch: same
+Abi: f39717fb915810d3037267d0701bcba2a11a019546688820dbcd6bfa9f36156f
+Description: C interface to the X Window System protocol, which replaces the traditional Xlib interface.
+Status: install ok installed
+
+Package: libx11
+Version: 1.8.14
+Depends: bzip2, libxcb, libxslt, vcpkg-make, xproto, xtrans
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 9bf516e27e482902136067868eae50eb16fde2bd14e1b9bc1dc654825ed38b6a
+Description: The X Window System is a network-transparent window system that was designed at MIT.
+Status: install ok installed
+
+Package: libx11
+Version: 1.8.14
+Depends: bzip2, libx11:x64-linux, libxcb, libxslt:x64-linux, vcpkg-make:x64-linux, xproto, xtrans
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: add5567f93d6c9358ef84bf94780ec0cdad6a17c8efad4a5421ecf02b9857f23
+Description: The X Window System is a network-transparent window system that was designed at MIT.
+Status: install ok installed
+
+Package: glfw3
+Version: 3.5.1
+Depends: libx11, vcpkg-cmake:x64-linux, vcpkg-cmake-config:x64-linux
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: 5250b0fcb4c6cd885714f78800e167a3b137909cf69fc7535e847fb70baaf14e
+Description: GLFW is a free, Open Source, multi-platform library for OpenGL, OpenGL ES and Vulkan application development. It provides a simple, platform-independent API for creating windows, contexts and surfaces, reading input, handling events, etc.
+Status: install ok installed
+
+Package: glm
+Version: 1.0.3
+Depends: vcpkg-cmake:x64-linux, vcpkg-cmake-config:x64-linux
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: 474811eb6aabece530a046cb40b8d390032a533c5a0106454cdc7706bd02c06e
+Description: OpenGL Mathematics (GLM)
+Status: install ok installed
+
+Package: imgui
+Version: 1.93.1
+Depends: vcpkg-cmake:x64-linux, vcpkg-cmake-config:x64-linux
+Architecture: x64-linux-compat
+Multi-Arch: same
+Abi: 7e3aaaea37dbc570feece7f5e864f3952574ea57e9e977ab840f8df586444d81
+Description: Bloat-free Immediate Mode Graphical User interface for C++ with minimal dependencies.
+Status: install ok installed
+
+Package: imgui
+Feature: glfw-binding
+Depends: glfw3
+Architecture: x64-linux-compat
+Multi-Arch: same
+Description: Make available GLFW binding
+Status: install ok installed
+
+Package: imgui
+Feature: opengl3-binding
+Architecture: x64-linux-compat
+Multi-Arch: same
+Description: Make available OpenGL3/ES/ES2 (modern) binding
+Status: install ok installed
+

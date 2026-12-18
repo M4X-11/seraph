@@ -1,0 +1,7 @@
+x64-linux-compat/
+x64-linux-compat/share/
+x64-linux-compat/share/iconv/
+x64-linux-compat/share/iconv/vcpkg-cmake-wrapper.cmake
+x64-linux-compat/share/libiconv/
+x64-linux-compat/share/libiconv/vcpkg.spdx.json
+x64-linux-compat/share/libiconv/vcpkg_abi_info.txt

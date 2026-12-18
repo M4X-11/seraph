@@ -1,0 +1,5 @@
+x64-linux-compat/
+x64-linux-compat/share/
+x64-linux-compat/share/libxcb/
+x64-linux-compat/share/libxcb/vcpkg.spdx.json
+x64-linux-compat/share/libxcb/vcpkg_abi_info.txt
