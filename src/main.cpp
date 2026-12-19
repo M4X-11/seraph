@@ -267,7 +267,7 @@ int main() {
             camPitch = std::clamp(camPitch + d.y * 0.01f, -1.4f, 1.4f);
             ImGui::ResetMouseDragDelta(ImGuiMouseButton_Right);
         }
-        camDist = std::clamp(camDist - ImGui::GetIO().MouseWheel * 0.15f, 0.4f, 5.0f);
+        //camDist = std::clamp(camDist - ImGui::GetIO().MouseWheel * 0.15f, 0.4f, 5.0f);
 
         const double dt = 1.0 / 60.0;
         if (isPlaying) {
@@ -319,7 +319,10 @@ int main() {
         ImGui_ImplOpenGL3_NewFrame();
         ImGui_ImplGlfw_NewFrame();
         ImGui::NewFrame();
-
+        
+        if (!ImGui::GetIO().WantCaptureMouse){
+        camDist = std::clamp(camDist - ImGui::GetIO().MouseWheel * 0.15f, 0.4f, 5.0f);
+        }
         ImGui::SetNextWindowPos(ImVec2(15, 15), ImGuiCond_FirstUseEver);
         ImGui::SetNextWindowSize(ImVec2(360, 340), ImGuiCond_FirstUseEver);
         ImGui::Begin("Seraph Engineering Controls");
